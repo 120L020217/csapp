@@ -1,0 +1,5 @@
+﻿  sum.c
+D:\c_c++\sum\sum\sum.c(6,10): warning C4018: “<”: 有符号/无符号不匹配
+D:\c_c++\sum\sum\sum.c(8,24): warning C4013: “sum”未定义；假设外部返回 int
+D:\c_c++\sum\sum\sum.c(13,16): warning C4018: “<=”: 有符号/无符号不匹配
+  sum.vcxproj -> D:\c_c++\sum\x64\Debug\sum.exe

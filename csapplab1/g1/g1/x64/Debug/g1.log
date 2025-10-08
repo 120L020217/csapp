@@ -1,0 +1,2 @@
+﻿  g1.c
+D:\c_c++\csapplab1\g1\g1\g1.c(23,29): warning C4013: “fib”未定义；假设外部返回 int

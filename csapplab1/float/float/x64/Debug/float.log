@@ -1,0 +1,4 @@
+﻿  float.c
+D:\c_c++\float\float\float.c(12,25): warning C4133: “函数”: 从“int [32]”到“char *”的类型不兼容
+D:\c_c++\float\float\float.c(29,33): warning C4028: 形参 2 与声明不同
+  float.vcxproj -> D:\c_c++\float\x64\Debug\float.exe

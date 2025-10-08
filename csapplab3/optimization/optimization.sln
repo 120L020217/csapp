@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32228.430
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "optimization", "optimization\optimization.vcxproj", "{07AC9C32-C740-47AF-87A3-1C67BFFA981F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Debug|x64.ActiveCfg = Debug|x64
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Debug|x64.Build.0 = Debug|x64
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Debug|x86.ActiveCfg = Debug|Win32
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Debug|x86.Build.0 = Debug|Win32
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Release|x64.ActiveCfg = Release|x64
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Release|x64.Build.0 = Release|x64
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Release|x86.ActiveCfg = Release|Win32
+		{07AC9C32-C740-47AF-87A3-1C67BFFA981F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC91C90B-561C-43E7-B6EF-1FB3CE3264BE}
+	EndGlobalSection
+EndGlobal
